@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.75 ),rgba(0,0,0,0.75 )), url(images/kuvendi.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background:rgba(79, 79, 79, 0.75);
+    width: 400px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.logo {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+    width: 100px;
+    cursor: pointer;
+}
+
+.form-box h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.form-box p {
+    color: black;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.inputs {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+
+.password-box {
+    position: relative;
+}
+
+.password-box .show-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #0073b1;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.forgot-link {
+    color: #0073b1;
+    font-size: 14px;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.sign-in-btn {
+    width: 100%;
+    background-color: #0073b1;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 12px;
+}
+
+.or {
+    font-size: 14px;
+    color: #666;
+    margin: 10px 0;
+}
+
+.apple-signin-btn {
+    width: 100%;
+    background-color: #000;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 16px;
+}
+
+.join-now {
+    font-size: 14px;
+}
+
+.join-now a {
+    color: #0073b1;
+    text-decoration: none;
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #666;
+}
+
+footer a {
+    color: #0073b1;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+h2 {
+    color: black;
+}
+
+.floatingbox label {
+    position: absolute;
+}

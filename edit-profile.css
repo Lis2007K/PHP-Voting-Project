@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* DEFAULT CSS  */
+body {
+    overflow-x: hidden;
+}
+
+body::-webkit-scrollbar {
+    width: 8px;
+}
+
+body::-webkit-scrollbar-track {
+    background: #fff;
+}
+
+body::-webkit-scrollbar-thumb {
+    background: #000;
+    border-radius: 10px;
+}
+
+.align-element {
+    padding: 0px 15px;
+}
+
+
+
+.main-container.active {
+    width: 95%;
+    left: 5%;
+}
+
+.main-container .title {
+    margin: 15px 0;
+    padding: 0 10px;
+}
+
+.main-container .title p {
+    font-size: 14px;
+    color: #000;
+}
+
+.main-container .title p span {
+    color: rgb(92, 103, 247);
+    cursor: pointer;
+}
+
+.main-container .title h3 {
+    font-weight: 400;
+}
+
+
+
+
+.profile-section {
+    margin-top: 100px; /* Give space below the header */
+    padding: 20px;
+    background-color: #f9fafc;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 100px;
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-header h2 {
+    font-size: 24px;
+    color: #333;
+}
+
+.profile-details {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.profile-details p {
+    margin: 10px 0;
+}
+
+.profile-details strong {
+    color: #333;
+}
+
+.profile-actions {
+    text-align: center;
+}
+
+.form-floating {
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #202947;
+}
